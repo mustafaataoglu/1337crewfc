@@ -637,10 +637,10 @@
   "dogrulandi": true
  },
  "onizleme:1337-Crew-FC-Son-Baski-FK-2026-12-02T210000000Z:2bc9ece877": {
-  "metin": "1337 Crew FC EfendiLig 2026-2027 sezonunun 10. haftasında 2 Aralık 2026 Çarşamba günü saat 21:00'de 1337 iç sahada Son Baskı FK'yi evine çağırıyor. 1337, 6 maçta 7 puanla 11. sırada yer alırken rakip Son Baskı FK 9 maçta 10 puanla 6. sırada. Geçmişte oynanan 5 maçın hepsini Son Baskı FK kazanmış olsa da 1337 son maçta Fire Dryer FC'yi 1-5 yendikten sonra bu karşılaşmaya çıkıyor.",
-  "model": "openrouter/free",
-  "zaman": "2026-11-30T14:34:48.126Z",
-  "dogrulandi": true,
-  "dogrulayan": "gemini-3.6-flash"
+  "metin": "EfendiLig 2026-2027 Sezonu 10. haftasında 1337 Crew FC, 2 Aralık 2026 Çarşamba günü saat 21:00'de ev sahibi olarak iç sahada Son Baskı FK ile karşılaşacak. Ligde 6 maçta 7 puan ve +6 averajla 11. sırada yer alan 1337 Crew FC, son maçında Fire Dryer FC 1-5 1337 Crew FC skoruyla galip geldi. 9 maçta 10 puan ve +3 averajla 6. sırada bulunan Son Baskı FK ile daha önce oynanan kayıtlı 5 maçta 0 1337 galibiyeti, 0 beraberlik ve 5 Son Baskı FK galibiyeti bulunuyor.",
+  "model": "gemini-3.7-flash",
+  "zaman": "2026-12-01T23:39:14.820Z",
+  "dogrulayan": "gemini-3.6-flash",
+  "dogrulandi": true
  }
 }
