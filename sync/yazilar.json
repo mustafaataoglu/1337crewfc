@@ -642,5 +642,12 @@
   "zaman": "2026-12-01T23:39:14.820Z",
   "dogrulayan": "gemini-3.6-flash",
   "dogrulandi": true
+ },
+ "onizleme:1337-Crew-FC-Atletico-Hybrid-2026-12-07T220000000Z:3696d60186": {
+  "metin": "EfendiLig 2026-2027 Sezonu 11. haftasında 1337 Crew FC, 7 Aralık 2026 Pazartesi günü saat 22:00'de iç sahada Atletico Hybrid ile karşılaşacak. Son maçında Fire Dryer FC'yi 1-5 mağlup eden 1337 Crew FC, ligde 6 maçta topladığı 7 puan ve +6 averajla 12. sırada yer alıyor. 9 maçta 8 puan ve +3 averajla 11. sırada bulunan Atletico Hybrid ile daha önce oynanan kayıtlı 4 maçta 1337 Crew FC 1 galibiyet alırken Atletico Hybrid 3 galibiyet elde etti.",
+  "model": "gemini-3.6-flash",
+  "zaman": "2026-12-02T18:36:02.488Z",
+  "dogrulayan": "gemini-3.6-flash",
+  "dogrulandi": true
  }
 }
