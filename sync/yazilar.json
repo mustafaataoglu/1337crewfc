@@ -649,5 +649,12 @@
   "zaman": "2026-12-02T18:36:02.488Z",
   "dogrulayan": "gemini-3.6-flash",
   "dogrulandi": true
+ },
+ "onizleme:1337-Crew-FC-Football-Brothers-United-2026-12-14T230000000Z:157cf5c62e": {
+  "metin": "EfendiLig 2026-2027 Sezonu 12. haftasında 1337 Crew FC, 14 Aralık 2026 Pazartesi günü saat 23:00'te iç sahada Football Brothers United'ı konuk edecek. Ligde 6 maçta 7 puan ve +6 averajla 12. sırada yer alan ve son maçında Fire Dryer FC'yi 1-5 mağlup eden 1337 Crew FC, 9 maçta 8 puan ve +5 averajla 10. sırada bulunan rakibiyle karşılaşacak. İki takım arasında daha önce oynanan kayıtlı 9 müsabakada 1337 Crew FC 2 galibiyet elde ederken Football Brothers United 7 galibiyet kazandı.",
+  "model": "gemini-3.6-flash",
+  "zaman": "2026-12-07T19:07:14.123Z",
+  "dogrulayan": "gemini-3.6-flash",
+  "dogrulandi": true
  }
 }
