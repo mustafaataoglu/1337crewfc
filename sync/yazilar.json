@@ -650,11 +650,18 @@
   "dogrulayan": "gemini-3.6-flash",
   "dogrulandi": true
  },
- "onizleme:1337-Crew-FC-Football-Brothers-United-2026-12-14T230000000Z:157cf5c62e": {
-  "metin": "EfendiLig 2026-2027 Sezonu 12. haftasında 1337 Crew FC, 14 Aralık 2026 Pazartesi günü saat 23:00'te iç sahada Football Brothers United'ı konuk edecek. Ligde 6 maçta 7 puan ve +6 averajla 12. sırada yer alan ve son maçında Fire Dryer FC'yi 1-5 mağlup eden 1337 Crew FC, 9 maçta 8 puan ve +5 averajla 10. sırada bulunan rakibiyle karşılaşacak. İki takım arasında daha önce oynanan kayıtlı 9 müsabakada 1337 Crew FC 2 galibiyet elde ederken Football Brothers United 7 galibiyet kazandı.",
+ "onizleme:1337-Crew-FC-Football-Brothers-United-2026-12-14T230000000Z:864feae04a": {
+  "metin": "EfendiLig 2026-2027 Sezonu 12. haftasında 1337 Crew FC, 14 Aralık 2026 Pazartesi günü saat 23:00'te iç sahada Football Brothers United ile karşılaşacak. Son maçında Atletico Hybrid'i 2-0 mağlup eden 1337 Crew FC 7 maçta 9 puan ve +8 averajla 8. sırada bulunurken, 9 maçta 8 puanı ve +5 averajı olan rakip Football Brothers United ise 11. sırada yer alıyor. İki takım arasındaki kayıtlı 9 karşılaşmada 1337 Crew FC 2 galibiyet alırken, hiç beraberlik yaşanmadı ve Football Brothers United 7 galibiyet elde etti.",
   "model": "gemini-3.6-flash",
-  "zaman": "2026-12-07T19:07:14.123Z",
-  "dogrulayan": "gemini-3.6-flash",
+  "zaman": "2026-12-08T15:55:40.482Z",
+  "dogrulayan": "openrouter/free",
+  "dogrulandi": true
+ },
+ "rapor:1337-Crew-FC-Atletico-Hybrid-2026-12-07T220000000Z:a7e647dc1a": {
+  "metin": "EfendiLig 2026-2027 Sezonu 11. haftasında, 7 Aralık 2026 Pazartesi günü ev sahibi 1337 Crew FC, Atletico Hybrid ile karşılaştı ve sahadan 2-0'lık galibiyetle ayrıldı. Mücadelede Mustafa Ataoğlu gol atarken, Yakup Mert Yılmazer asist yaptı. Maçın MVP'si ise 1337 Crew FC oyuncusu Yasin Enes Aksu oldu.",
+  "model": "gemini-3.6-flash",
+  "zaman": "2026-12-08T15:56:15.803Z",
+  "dogrulayan": "openrouter/free",
   "dogrulandi": true
  }
 }
