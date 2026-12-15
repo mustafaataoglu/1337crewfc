@@ -663,5 +663,11 @@
   "zaman": "2026-12-14T10:47:47.461Z",
   "dogrulayan": "gemini-3.7-flash",
   "dogrulandi": true
+ },
+ "onizleme:Cicek-Spor-1337-Crew-FC-2026-11-04T210000000Z:62084774f6": {
+  "metin": "EfendiLig 2026-2027 Sezonu'nun 6. haftasında 1337 Crew FC, 22 Aralık 2026 Salı günü saat 23:00'te deplasmanda Çiçek Spor ile karşılaşacak. Ligde 7 maçta 9 puan ve +8 averajla 8. sırada yer alan 1337, son maçında Atletico Hybrid'i 2-0 mağlup etti. 10 maçta 5 puan ve -13 averajla 14. sırada bulunan ev sahibi Çiçek Spor ile daha önce oynanan 4 karşılaşmanın tamamını Çiçek Spor kazandı.",
+  "model": "gemini-3.6-flash",
+  "zaman": "2026-12-15T08:06:19.201Z",
+  "dogrulandi": false
  }
 }
