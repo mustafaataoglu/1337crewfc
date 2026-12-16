@@ -657,11 +657,17 @@
   "dogrulayan": "gemini-3.7-flash",
   "dogrulandi": true
  },
- "onizleme:Cicek-Spor-1337-Crew-FC-2026-11-04T210000000Z:62084774f6": {
-  "metin": "EfendiLig 2026-2027 Sezonu'nun 6. haftasında 1337 Crew FC, 22 Aralık 2026 Salı günü saat 23:00'te deplasmanda Çiçek Spor ile karşılaşacak. Ligde 7 maçta 9 puan ve +8 averajla 8. sırada yer alan 1337, son maçında Atletico Hybrid'i 2-0 mağlup etti. 10 maçta 5 puan ve -13 averajla 14. sırada bulunan ev sahibi Çiçek Spor ile daha önce oynanan 4 karşılaşmanın tamamını Çiçek Spor kazandı.",
+ "onizleme:Cicek-Spor-1337-Crew-FC-2026-11-04T210000000Z:b9f4a929c2": {
+  "metin": "EfendiLig 2026-2027 Sezonu 6. haftasında 1337 Crew FC, 22 Aralık 2026 Salı günü saat 23:00'te deplasmanda Çiçek Spor ile karşılaşacak. Son maçında Football Brothers United'a 2-6 mağlup olan 1337 Crew FC, ligde 8 maçta topladığı 9 puan ve +4 averajla 11. sırada bulunuyor. 11 maçta 6 puan ve -13 averajla 13. sırada yer alan Çiçek Spor ile daha önce oynanan kayıtlı 4 karşılaşmanın tamamını rakip takım kazandı.",
   "model": "gemini-3.6-flash",
-  "zaman": "2026-12-15T08:06:19.201Z",
-  "dogrulandi": true,
-  "dogrulayan": "gemini-3.8-flash"
+  "zaman": "2026-12-16T14:51:42.727Z",
+  "dogrulayan": "gemini-3.6-flash",
+  "dogrulandi": true
+ },
+ "rapor:1337-Crew-FC-Football-Brothers-United-2026-12-14T230000000Z:6676764b3f": {
+  "metin": "EfendiLig 2026-2027 Sezonu'nun 12. haftasında, 14 Aralık 2026 Pazartesi günü ev sahibi olarak Football Brothers United ile karşılaşan 1337 Crew FC, sahadan 2-6'lık mağlubiyetle ayrıldı. 1337 Crew FC'nin gollerini Kemal Sezer Şahin ve Mustafa Ataoğlu kaydederken, Oğuzhan Uygur asist yaptı. Maçın en değerli oyuncusu ise Football Brothers United'dan Selçuk Türkmen seçildi.",
+  "model": "gemini-3.6-flash",
+  "zaman": "2026-12-16T14:55:27.788Z",
+  "dogrulandi": false
  }
 }
