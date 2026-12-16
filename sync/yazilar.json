@@ -601,13 +601,6 @@
   "dogrulayan": "gemini-3.6-flash",
   "dogrulandi": true
  },
- "onizleme:Cicek-Spor-1337-Crew-FC-2026-11-04T210000000Z:ad782b0cf4": {
-  "metin": "EfendiLig 2026-2027 Sezonu 6. haftasında 1337 Crew FC, 4 Kasım 2026 Çarşamba günü saat 21:00'de ev sahibi Çiçek Spor ile deplasmanda karşılaşacak. Ligde 4 maçta 3 puan ve +1 averajla 11. sırada yer alan ve son maçında Bordreaux JB'ye 0-4 mağlup olan 1337 Crew FC, 5 maçta 2 puan ve -4 averajla 13. sırada bulunan rakibiyle oynayacak. İki takım arasında daha önce oynanan kayıtlı 4 maçta 1337 galibiyeti ve beraberlik çıkmazken, 4 karşılaşmayı da Çiçek Spor kazandı.",
-  "model": "gemini-3.6-flash",
-  "zaman": "2026-11-04T08:09:18.100Z",
-  "dogrulayan": "openrouter/free",
-  "dogrulandi": true
- },
  "onizleme:1337-Crew-FC-Dikilitas-Galaxy-FC-2026-11-11T210000000Z:959815c785": {
   "metin": "EfendiLig 2026-2027 Sezonu 7. haftasında 1337 Crew FC, 10 Kasım 2026 Salı günü saat 23:00'te evinde Dikilitaş Galaxy FC ile karşılaşacak. Son maçında Bordreaux JB'ye 0-4 yenilen 1337 Crew FC ligde 4 maçta topladığı 3 puan ve +1 averajla 11. sırada yer alırken, rakibi ise 5 maçta 7 puan ve +1 averajla 7. sırada bulunuyor. İki takım arasında daha önce oynanan kayıtlı 3 karşılaşmanın tamamını Dikilitaş Galaxy FC kazandı.",
   "model": "gemini-3.6-flash",
@@ -668,6 +661,7 @@
   "metin": "EfendiLig 2026-2027 Sezonu'nun 6. haftasında 1337 Crew FC, 22 Aralık 2026 Salı günü saat 23:00'te deplasmanda Çiçek Spor ile karşılaşacak. Ligde 7 maçta 9 puan ve +8 averajla 8. sırada yer alan 1337, son maçında Atletico Hybrid'i 2-0 mağlup etti. 10 maçta 5 puan ve -13 averajla 14. sırada bulunan ev sahibi Çiçek Spor ile daha önce oynanan 4 karşılaşmanın tamamını Çiçek Spor kazandı.",
   "model": "gemini-3.6-flash",
   "zaman": "2026-12-15T08:06:19.201Z",
-  "dogrulandi": false
+  "dogrulandi": true,
+  "dogrulayan": "gemini-3.8-flash"
  }
 }
