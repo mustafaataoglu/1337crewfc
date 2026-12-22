@@ -629,13 +629,6 @@
   "dogrulayan": "gemini-3.7-flash",
   "dogrulandi": true
  },
- "onizleme:1337-Crew-FC-Son-Baski-FK-2026-12-02T210000000Z:2bc9ece877": {
-  "metin": "EfendiLig 2026-2027 Sezonu 10. haftasında 1337 Crew FC, 2 Aralık 2026 Çarşamba günü saat 21:00'de ev sahibi olarak iç sahada Son Baskı FK ile karşılaşacak. Ligde 6 maçta 7 puan ve +6 averajla 11. sırada yer alan 1337 Crew FC, son maçında Fire Dryer FC 1-5 1337 Crew FC skoruyla galip geldi. 9 maçta 10 puan ve +3 averajla 6. sırada bulunan Son Baskı FK ile daha önce oynanan kayıtlı 5 maçta 0 1337 galibiyeti, 0 beraberlik ve 5 Son Baskı FK galibiyeti bulunuyor.",
-  "model": "gemini-3.7-flash",
-  "zaman": "2026-12-01T23:39:14.820Z",
-  "dogrulayan": "gemini-3.6-flash",
-  "dogrulandi": true
- },
  "onizleme:1337-Crew-FC-Atletico-Hybrid-2026-12-07T220000000Z:3696d60186": {
   "metin": "EfendiLig 2026-2027 Sezonu 11. haftasında 1337 Crew FC, 7 Aralık 2026 Pazartesi günü saat 22:00'de iç sahada Atletico Hybrid ile karşılaşacak. Son maçında Fire Dryer FC'yi 1-5 mağlup eden 1337 Crew FC, ligde 6 maçta topladığı 7 puan ve +6 averajla 12. sırada yer alıyor. 9 maçta 8 puan ve +3 averajla 11. sırada bulunan Atletico Hybrid ile daha önce oynanan kayıtlı 4 maçta 1337 Crew FC 1 galibiyet alırken Atletico Hybrid 3 galibiyet elde etti.",
   "model": "gemini-3.6-flash",
@@ -670,5 +663,12 @@
   "zaman": "2026-12-16T14:55:27.788Z",
   "dogrulandi": true,
   "dogrulayan": "gemini-3.6-flash"
+ },
+ "onizleme:1337-Crew-FC-Son-Baski-FK-2026-12-02T210000000Z:cfdb228a5d": {
+  "metin": "EfendiLig 2026-2027 Sezonu 10. haftasında 1337 Crew FC, 28 Aralık 2026 Pazartesi günü saat 21:00'de evinde Son Baskı FK ile karşılaşacak. Ligde 8 maçta 9 puan ve +4 averajla 11. sırada yer alan 1337 Crew FC, son maçında Football Brothers United'a 2-6 mağlup oldu. 11 maçta 14 puan ve +7 averajla 4. sırada bulunan Son Baskı FK, iki takım arasındaki kayıtlı 5 maçın tamamını kazandı.",
+  "model": "gemini-3.8-flash",
+  "zaman": "2026-12-22T20:00:25.795Z",
+  "dogrulayan": "gemini-3.6-flash",
+  "dogrulandi": true
  }
 }
