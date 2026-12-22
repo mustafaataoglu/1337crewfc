@@ -675,6 +675,7 @@
   "metin": "EfendiLig 2026-2027 Sezonu'nun 6. haftasında, 22 Aralık 2026 Salı günü 1337 Crew FC deplasmanda Çiçek Spor'a 5-1 mağlup oldu. Karşılaşmada 1337 Crew FC'nin tek golünü Kemal Sezer Şahin'in asistinde Mert Demir attı. Maçın en değerli oyuncusu ise Çiçek Spor oyuncusu Erkan Tunçer seçildi.",
   "model": "gemini-3.6-flash",
   "zaman": "2026-12-22T21:20:09.688Z",
-  "dogrulandi": false
+  "dogrulandi": true,
+  "dogrulayan": "gemini-3.8-flash"
  }
 }
