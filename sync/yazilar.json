@@ -664,13 +664,6 @@
   "dogrulandi": true,
   "dogrulayan": "gemini-3.6-flash"
  },
- "onizleme:1337-Crew-FC-Son-Baski-FK-2026-12-02T210000000Z:97252f0178": {
-  "metin": "EfendiLig 2026-2027 Sezonu 10. haftasında 1337 Crew FC, 28 Aralık 2026 Pazartesi günü saat 21:00'de iç sahada Son Baskı FK ile karşılaşacak. Son maçında Çiçek Spor'a 5-1 mağlup olan 1337 Crew FC, ligde 8 maçta topladığı 9 puan ve +4 averajla 11. sırada yer alıyor. 11 maçta 14 puan ve +7 averajla 4. sırada bulunan Son Baskı FK ise iki takım arasında daha önce oynanan 5 karşılaşmanın tamamını kazandı.",
-  "model": "gemini-3.6-flash",
-  "zaman": "2026-12-22T21:18:58.026Z",
-  "dogrulayan": "gemini-3.6-flash",
-  "dogrulandi": true
- },
  "rapor:Cicek-Spor-1337-Crew-FC-2026-11-04T210000000Z:6549cb6a0f": {
   "metin": "EfendiLig 2026-2027 Sezonu'nun 6. haftasında, 22 Aralık 2026 Salı günü 1337 Crew FC deplasmanda Çiçek Spor'a 5-1 mağlup oldu. Karşılaşmada 1337 Crew FC'nin tek golünü Kemal Sezer Şahin'in asistinde Mert Demir attı. Maçın en değerli oyuncusu ise Çiçek Spor oyuncusu Erkan Tunçer seçildi.",
   "model": "gemini-3.6-flash",
@@ -682,6 +675,7 @@
   "metin": "EfendiLig 2026-2027 Sezonu 10. haftasında 1337 Crew FC, 28 Aralık 2026 Pazartesi günü saat 21:00'de iç sahada Son Baskı FK ile karşılaşacak. Son maçında Çiçek Spor'a 5-1 mağlup olan ev sahibi 1337 Crew FC, ligde 9 maçta topladığı 9 puan ve 0 averajla 11. sırada yer alıyor. 11 maçta 14 puan ve +7 averajla 4. sırada bulunan rakibiyle daha önce 5 kayıtlı maça çıkan 1337 Crew FC, bu karşılaşmalarda galibiyet veya beraberlik elde edemezken tüm maçları Son Baskı FK kazandı.",
   "model": "gemini-3.6-flash",
   "zaman": "2026-12-23T17:33:05.489Z",
-  "dogrulandi": false
+  "dogrulandi": true,
+  "dogrulayan": "gemini-3.7-flash"
  }
 }
