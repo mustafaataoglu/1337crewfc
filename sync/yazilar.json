@@ -678,18 +678,18 @@
   "dogrulandi": true,
   "dogrulayan": "gemini-3.7-flash"
  },
- "onizleme:GoodFellas-FC-1337-Crew-FC-2027-01-19T220000000Z:067f218899": {
-  "metin": "1337 Crew FC, EfendiLig 2026-2027 Sezonu 13. haftasında 19 Ocak 2027 Salı günü saat 22:00'de GoodFellas FC deplasmanına çıkıyor. Ligde 9 maçta 9 puan ve 0 averajla 11. sırada yer alan 1337 Crew FC, 11 maçta 22 puan ve +40 averajla 1. sırada bulunan GoodFellas FC ile karşılaşacak. İki takım arasındaki daha önceki 4 maçı da GoodFellas FC kazanırken, 1337 Crew FC ligdeki son maçında Son Baskı FK'ye 1-4 mağlup olmuştu.",
-  "model": "gemini-3.8-flash",
-  "zaman": "2026-12-28T21:04:53.161Z",
-  "dogrulayan": "gemini-3.7-flash",
-  "dogrulandi": true
- },
  "rapor:1337-Crew-FC-Son-Baski-FK-2026-12-02T210000000Z:7738ffab59": {
   "metin": "EfendiLig 2026-2027 Sezonu 10. haftasında 28 Aralık 2026 Pazartesi günü iç sahada oynanan maçta 1337 Crew FC, Son Baskı FK karşısında sahadan 1-4 mağlup ayrıldı. Karşılaşmada 1337 Crew FC'nin tek golünü Akif Kaymak attı.",
   "model": "gemini-3.8-flash",
   "zaman": "2026-12-28T21:06:08.790Z",
   "dogrulayan": "gemini-3.7-flash",
+  "dogrulandi": true
+ },
+ "onizleme:GoodFellas-FC-1337-Crew-FC-2027-01-19T220000000Z:1baaf5dd3c": {
+  "metin": "EfendiLig 2026-2027 Sezonu'nun 13. haftasında 1337 Crew FC, 19 Ocak 2027 Salı günü saat 22:00'de deplasmanda GoodFellas FC ile karşılaşacak. Son maçında Son Baskı FK'ye 1-4 mağlup olan 1337 Crew FC, ligde 10 maçta 9 puan ve -3 averajla 11. sırada yer alıyor. 11 maçta 22 puan ve +40 averajla 1. sırada bulunan ev sahibi GoodFellas FC ile daha önce oynanan kayıtlı 4 maçın tamamını GoodFellas FC kazandı.",
+  "model": "gemini-3.6-flash",
+  "zaman": "2026-12-30T14:47:39.895Z",
+  "dogrulayan": "gemini-3.6-flash",
   "dogrulandi": true
  }
 }
